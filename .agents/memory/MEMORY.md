@@ -1,0 +1,3 @@
+- [Stale development previews](preview-freshness.md) — a cache-busted preview URL resolved a user-visible mismatch despite a healthy server.
+- [Download verification](download-verification.md) — successive report exports may overwrite the same filename; check content, not just new filenames.
+- [GitHub sync verification](github-sync-verification.md) — a healthy connection or public fetch does not establish push authorization; verify the remote commit.
