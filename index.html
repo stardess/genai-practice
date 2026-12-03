@@ -575,6 +575,28 @@
         color: var(--muted);
         font-size: 12px;
       }
+      .zone-label {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 4px 12px;
+        margin: 0 0 12px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .zone-name {
+        color: var(--navy);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      #results {
+        margin-top: 30px;
+        padding-top: 22px;
+        border-top: 2px solid #c9d5e0;
+      }
+      .section-heading .step-title { font-size: 14px; }
       .coverage {
         margin: 0 0 14px;
       }
@@ -900,6 +922,7 @@
         </p>
       </section>
 
+      <div class="zone-label"><span class="zone-name">Inputs</span><span>Steps 1–2 · what the agent did, and what it was allowed to do</span></div>
       <section class="setup-grid" aria-label="Session setup">
         <div class="panel input-panel">
           <div class="panel-heading">
@@ -965,6 +988,7 @@
       <div class="error" id="error" role="alert"></div>
 
       <section id="results" aria-label="Analysis results">
+        <div class="zone-label"><span class="zone-name">Results</span><span>Steps 3–4 · check the evidence, review each flag, then sign off and export</span></div>
         <div class="results-title-row">
           <div>
             <h2 id="results-heading">Session findings</h2>
@@ -982,7 +1006,7 @@
           <section class="panel" aria-label="Action timeline">
             <div class="section-heading">
               <div>
-                <h3>Action timeline</h3>
+                <h3 class="step-title"><span class="step">E</span> Evidence: action timeline</h3>
                 <p>
                   Every action from the log, parsed without AI. Secrets are
                   redacted.
@@ -997,7 +1021,7 @@
             <section class="panel" aria-label="Flags to review">
               <div class="section-heading">
                 <div>
-                  <h3>Flags to review</h3>
+                  <h3 class="step-title"><span class="step">3</span> Flags to review</h3>
                   <p>Confirm or dismiss each flag before exporting.</p>
                 </div>
                 <span class="count-label" id="open-count"></span>
@@ -1008,7 +1032,7 @@
             <section class="panel" aria-label="Summary">
               <div class="section-heading">
                 <div>
-                  <h3>Summary</h3>
+                  <h3 class="step-title"><span class="step">4</span> Summary and sign-off</h3>
                   <p>
                     Edit as needed. Every claim should cite a log line, like
                     [L4].
